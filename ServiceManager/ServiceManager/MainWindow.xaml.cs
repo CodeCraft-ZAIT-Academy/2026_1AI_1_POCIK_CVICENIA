@@ -105,5 +105,11 @@ namespace ServiceManager
                 ZobrazDetail();
             }
         }
+
+        private void Button_NovaZakazka_Click(object sender, RoutedEventArgs e)
+        {
+            NovaZakazkaWindow okno = new NovaZakazkaWindow();
+            okno.ShowDialog();
+        }
     }
 }

@@ -1,0 +1,24 @@
+﻿<Window x:Class="ServiceManager.NovaZakazkaWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ServiceManager"
+        mc:Ignorable="d"
+        Title="NovaZakazkaWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="TextBox_Meno" HorizontalAlignment="Center" Margin="0,48,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="152" Height="30" TextChanged="TextBox_TextChanged"/>
+        <TextBox x:Name="TextBox_TelCislo" HorizontalAlignment="Center" Margin="0,118,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="152" Height="30"/>
+        <TextBox x:Name="TextBox_Zariadenie" HorizontalAlignment="Center" Margin="0,187,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="152" Height="30"/>
+        <TextBox x:Name="TextBox_PopisPoruchy" HorizontalAlignment="Center" Margin="0,259,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="152" Height="30"/>
+        <TextBox x:Name="TextBox_Cena" HorizontalAlignment="Center" Margin="0,323,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="152" Height="30"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,22,0,0" TextAlignment="Center" TextWrapping="Wrap" Text="Zadajte svoje Meno" VerticalAlignment="Top" Width="152" Height="21"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,92,0,0" TextAlignment="Center" TextWrapping="Wrap" Text="Zadajte svoje telefónne číslo" VerticalAlignment="Top" Width="152" Height="21"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,161,0,0" TextAlignment="Center" TextWrapping="Wrap" Text="Zadajte zariadenie" VerticalAlignment="Top" Width="152" Height="21"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,233,0,0" TextAlignment="Center" TextWrapping="Wrap" Text="Zadajte popis poruchy" VerticalAlignment="Top" Width="152" Height="21"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0,302,0,0" TextAlignment="Center" TextWrapping="Wrap" Text="Zadajte cenu" VerticalAlignment="Top" Width="152" Height="21"/>
+        <Button x:Name="Button_Pridat" Content="Pridať" HorizontalAlignment="Left" Margin="574,398,0,0" VerticalAlignment="Top" Width="63" Click="Button_Pridat_Click"/>
+        <Button x:Name="Button_Zrusit" Content="Zrušiť" HorizontalAlignment="Left" Margin="674,398,0,0" VerticalAlignment="Top" Width="63" Click="Button_Zrusit_Click"/>
+
+    </Grid>
+</Window>
