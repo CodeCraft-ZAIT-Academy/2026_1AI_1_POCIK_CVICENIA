@@ -12,44 +12,64 @@ using System.Windows.Shapes;
 
 namespace ServiceManager
 {
-    /// <summary>
-    /// Interaction logic for NovaZakazkaWindow.xaml
-    /// </summary>
+
     public partial class NovaZakazkaWindow : Window
     {
 
-        List<Zakazka> zakazky = new List<Zakazka>();
+        public Zakazka Vysledok { get; private set; }
+
         public NovaZakazkaWindow()
         {
             InitializeComponent();
-
-
-            zakazky.Add(new Zakazka(TextBox_Meno.Text,
-                TextBox_TelCislo.Text,
-                TextBox_Zariadenie.Text,
-                TextBox_PopisPoruchy.Text,
-                double.Parse(TextBox_Cena.Text)));
-
-
-
+            { 
+            }
         }
 
+            
+           
         private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
 
         }
+        
 
         private void Button_Pridat_Click(object sender, RoutedEventArgs e)
         {
-            //MainWindow mainWindow = new MainWindow();
-            //mainWindow.zakazky.Add(new Zakazka(TextBox_Meno.Text, TextBox_Zariadenie.Text,
-            //    TextBox_PopisPoruchy.Text, double.Parse(TextBox_Cena.Text), TextBox_TelCislo.Text));
+            if (TextBox_Meno.Text == "" || TextBox_TelCislo.Text == "" || TextBox_Zariadenie.Text == "" || TextBox_PopisPoruchy.Text == "" || TextBox_Cena.Text == "")
+            {
+                MessageBox.Show("Vyplň všetky údaje!");
+                return;
+            }
+
+
+            double cena;
+
+            if (double.TryParse(TextBox_Cena.Text, out cena) == false || cena < 0)
+            {
+                MessageBox.Show("Zadaj správnu cenu!");
+                return;
+            }
+
+            Vysledok = new Zakazka(
+                TextBox_Meno.Text,
+                TextBox_Zariadenie.Text,
+                TextBox_PopisPoruchy.Text,
+                cena,
+                TextBox_TelCislo.Text
+            );
+
+            DialogResult = true;
+            Close();
         }
+
 
         private void Button_Zrusit_Click(object sender, RoutedEventArgs e)
         {
+            DialogResult = false;
+            Close();
+           MessageBox.Show("Naozaj chcete zrušiť zakázku?","Zrušenie", MessageBoxButton.YesNo);
+           
 
-            
         }
     }
 }

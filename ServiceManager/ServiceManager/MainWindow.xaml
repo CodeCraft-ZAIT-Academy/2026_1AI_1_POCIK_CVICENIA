@@ -52,6 +52,7 @@
                     Height="30"
                     Click="btnOdstranit_Click" />
             <Button x:Name="Button_NovaZakazka" Content="Nová zákazka" Height="30" Margin="0,5,0,5" Click="Button_NovaZakazka_Click"/>
+            <Button x:Name="Button_Upravit" Content="Upraviť zakázku" Height="30" Click="Button_Upravit_Click"/>
 
         </StackPanel>
 

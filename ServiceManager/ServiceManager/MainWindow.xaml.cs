@@ -109,7 +109,21 @@ namespace ServiceManager
         private void Button_NovaZakazka_Click(object sender, RoutedEventArgs e)
         {
             NovaZakazkaWindow okno = new NovaZakazkaWindow();
-            okno.ShowDialog();
+
+            if (okno.ShowDialog() == true)
+            {
+                Zakazka nova = okno.Vysledok;
+                zakazky.Add(nova);
+                lbZakazky.Items.Refresh();
+                lblPocet.Content = "Počet zákaziek: " + zakazky.Count;
+                lbZakazky.SelectedItem = nova;
+            }
+        }
+
+        private void Button_Upravit_Click(object sender, RoutedEventArgs e)
+        {
+            NovaZakazkaWindow okno = new NovaZakazkaWindow();
+
         }
     }
 }
