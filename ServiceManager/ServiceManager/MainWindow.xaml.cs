@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Security;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
@@ -120,9 +121,28 @@ namespace ServiceManager
             }
         }
 
+
+
         private void Button_Upravit_Click(object sender, RoutedEventArgs e)
         {
-            NovaZakazkaWindow okno = new NovaZakazkaWindow();
+            if (lbZakazky.SelectedItem != null)
+            {
+                Zakazka z = (Zakazka)lbZakazky.SelectedItem;
+
+                NovaZakazkaWindow okno = new NovaZakazkaWindow(z);
+
+                if (okno.ShowDialog() == true)
+                {
+                   
+                    lbZakazky.Items.Refresh();
+                    ZobrazDetail();
+                }
+            }
+            else
+            {
+                MessageBox.Show("Najskôr vyber zákazku.");
+            }
+        
 
         }
     }
