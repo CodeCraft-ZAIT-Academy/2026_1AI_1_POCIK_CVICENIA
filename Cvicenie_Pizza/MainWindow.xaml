@@ -1,0 +1,25 @@
+﻿<Window x:Class="Cvicenie_Pizza.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pizzeria" SizeToContent="WidthAndHeight" ResizeMode="NoResize">
+    <Canvas Width="790" Height="420" Margin="15">
+        <TextBlock Text="Ingredients" FontWeight="Bold" FontSize="18" />
+        <Button Content="Mushrooms" Click="Mushrooms_Click" Canvas.Top="35" Width="165" Padding="8" />
+        <Button Content="Olives" Click="Olives_Click" Canvas.Top="80" Width="165" Padding="8" />
+        <Button Content="Ham" Click="Ham_Click" Canvas.Top="125" Width="165" Padding="8" />
+
+        <Canvas x:Name="pizzaCanvas" Canvas.Left="180" Width="420" Height="420">
+            <Image x:Name="pizzaImage" Source="Images/PizzaBase.png" Width="420" Height="420" Stretch="Fill" />
+        </Canvas>
+        <Button x:Name="Button_OdovzdajPizzu" Content="Odovzdaj Pizzu" Canvas.Left="670" Canvas.Top="210" Height="68" Width="110" HorizontalAlignment="Center" VerticalAlignment="Top" Click="Button_OdovzdajPizzu_Click"/>
+        <Label x:Name="Label_Sunka" Content="Label" Canvas.Left="685" Canvas.Top="129" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Label x:Name="Label_Sampiony" Content="Label" Canvas.Left="685" Canvas.Top="34" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Label x:Name="Label_Olivy" Content="Label" Canvas.Left="685" Canvas.Top="87" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Label x:Name="Label_HotovePizze" Content="Label" Canvas.Left="687" Canvas.Top="179" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Label x:Name="Label_Fail" Content="Label" Canvas.Left="742" Canvas.Top="179" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Button x:Name="CleanPizza" Content="CleanPizza" Canvas.Left="670" Canvas.Top="324" Height="52" Width="110" HorizontalAlignment="Center" VerticalAlignment="Top" Click="CleanPizza_Click"/>
+        <TextBlock Canvas.Left="618" TextWrapping="Wrap" Text="Sunka" Canvas.Top="134" HorizontalAlignment="Left" VerticalAlignment="Top" RenderTransformOrigin="0.575,0.397"/>
+        <TextBlock Canvas.Left="605" TextWrapping="Wrap" Text="Sampiony" Canvas.Top="44" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <TextBlock Canvas.Left="618" TextWrapping="Wrap" Text="Olivy" Canvas.Top="89" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+    </Canvas>
+</Window>
