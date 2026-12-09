@@ -45,6 +45,7 @@ namespace Cvicenie_Pizza
         private void Mushrooms_Click(object sender, RoutedEventArgs e)
         {
             AddImage(MushroomImage);
+
             MyPizza.Mushroom.ItemCount++;
 
         }
