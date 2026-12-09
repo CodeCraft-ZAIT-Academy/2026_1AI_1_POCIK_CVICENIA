@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.12.35707.178 d17.12
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12306.390 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp1", "ConsoleApp1\ConsoleApp1.csproj", "{17D4F3D4-B186-4D4C-A320-ECCB42E01437}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cvicenie_Pizza", "..\..\2026_1AI_1_POCIK_CVICENIA2\Cvicenie_Pizza\Cvicenie_Pizza.csproj", "{11E15A5D-1E22-18AF-A618-FC50236907AA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{17D4F3D4-B186-4D4C-A320-ECCB42E01437}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{17D4F3D4-B186-4D4C-A320-ECCB42E01437}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{17D4F3D4-B186-4D4C-A320-ECCB42E01437}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11E15A5D-1E22-18AF-A618-FC50236907AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11E15A5D-1E22-18AF-A618-FC50236907AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11E15A5D-1E22-18AF-A618-FC50236907AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11E15A5D-1E22-18AF-A618-FC50236907AA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
